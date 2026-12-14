@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-14T20:17:31+03:30",
+  "updated_at": "2026-12-15T00:17:26+03:30",
   "summary": {
     "active_configs": 2275,
-    "active_proxies": 1847,
-    "countries_count": 45,
+    "active_proxies": 1858,
+    "countries_count": 46,
     "total_donors": 100,
     "config_donors": 100,
-    "proxy_donors": 90,
+    "proxy_donors": 91,
     "protocols": {
       "xray:hy2": 113,
       "xray:vless": 1006,
       "xray:ss": 431,
       "xray:vmess": 707,
       "xray:trojan": 18,
-      "telegram-proxy:proxy": 1663,
+      "telegram-proxy:proxy": 1674,
       "telegram-proxy:webproxy": 184
     },
     "countries": [
@@ -21,37 +21,37 @@
         "code": "US",
         "name": "United States",
         "configs_count": 743,
-        "proxies_count": 233,
+        "proxies_count": 225,
         "avg_config_ping": 775.9,
-        "avg_proxy_ping": 337.4,
-        "total": 976
+        "avg_proxy_ping": 229.2,
+        "total": 968
       },
       {
         "code": "DE",
         "name": "Germany",
         "configs_count": 242,
-        "proxies_count": 631,
+        "proxies_count": 629,
         "avg_config_ping": 582.4,
-        "avg_proxy_ping": 206.2,
-        "total": 873
+        "avg_proxy_ping": 156.2,
+        "total": 871
       },
       {
         "code": "IR",
         "name": "Iran",
         "configs_count": 0,
-        "proxies_count": 605,
+        "proxies_count": 610,
         "avg_config_ping": 0,
-        "avg_proxy_ping": 173.6,
-        "total": 605
+        "avg_proxy_ping": 84.7,
+        "total": 610
       },
       {
         "code": "NL",
         "name": "The Netherlands",
         "configs_count": 224,
-        "proxies_count": 60,
+        "proxies_count": 59,
         "avg_config_ping": 433.1,
-        "avg_proxy_ping": 112.2,
-        "total": 284
+        "avg_proxy_ping": 91.5,
+        "total": 283
       },
       {
         "code": "XX",
@@ -59,7 +59,7 @@
         "configs_count": 8,
         "proxies_count": 168,
         "avg_config_ping": 3727.0,
-        "avg_proxy_ping": 82.3,
+        "avg_proxy_ping": 588.8,
         "total": 176
       },
       {
@@ -68,26 +68,26 @@
         "configs_count": 149,
         "proxies_count": 5,
         "avg_config_ping": 253.9,
-        "avg_proxy_ping": 124.5,
+        "avg_proxy_ping": 71.7,
         "total": 154
       },
       {
         "code": "JP",
         "name": "Japan",
         "configs_count": 142,
-        "proxies_count": 0,
+        "proxies_count": 1,
         "avg_config_ping": 1274.1,
-        "avg_proxy_ping": 0,
-        "total": 142
+        "avg_proxy_ping": 21.4,
+        "total": 143
       },
       {
         "code": "FI",
         "name": "Finland",
         "configs_count": 35,
-        "proxies_count": 87,
+        "proxies_count": 98,
         "avg_config_ping": 367.3,
-        "avg_proxy_ping": 217.0,
-        "total": 122
+        "avg_proxy_ping": 114.6,
+        "total": 133
       },
       {
         "code": "SG",
@@ -95,7 +95,7 @@
         "configs_count": 102,
         "proxies_count": 1,
         "avg_config_ping": 961.8,
-        "avg_proxy_ping": 337.2,
+        "avg_proxy_ping": 327.5,
         "total": 103
       },
       {
@@ -113,17 +113,17 @@
         "configs_count": 58,
         "proxies_count": 7,
         "avg_config_ping": 446.1,
-        "avg_proxy_ping": 121.8,
+        "avg_proxy_ping": 152.3,
         "total": 65
       },
       {
         "code": "GB",
         "name": "United Kingdom",
         "configs_count": 62,
-        "proxies_count": 3,
+        "proxies_count": 2,
         "avg_config_ping": 480.0,
-        "avg_proxy_ping": 224.4,
-        "total": 65
+        "avg_proxy_ping": 53.0,
+        "total": 64
       },
       {
         "code": "CH",
@@ -140,7 +140,7 @@
         "configs_count": 43,
         "proxies_count": 6,
         "avg_config_ping": 946.5,
-        "avg_proxy_ping": 43.2,
+        "avg_proxy_ping": 42.6,
         "total": 49
       },
       {
@@ -149,7 +149,7 @@
         "configs_count": 33,
         "proxies_count": 6,
         "avg_config_ping": 283.8,
-        "avg_proxy_ping": 587.6,
+        "avg_proxy_ping": 101.9,
         "total": 39
       },
       {
@@ -176,17 +176,17 @@
         "configs_count": 30,
         "proxies_count": 2,
         "avg_config_ping": 1009.1,
-        "avg_proxy_ping": 89.1,
+        "avg_proxy_ping": 26.1,
         "total": 32
       },
       {
         "code": "RU",
         "name": "Russia",
         "configs_count": 24,
-        "proxies_count": 5,
+        "proxies_count": 3,
         "avg_config_ping": 609.5,
-        "avg_proxy_ping": 472.4,
-        "total": 29
+        "avg_proxy_ping": 119.6,
+        "total": 27
       },
       {
         "code": "BR",
@@ -198,22 +198,22 @@
         "total": 26
       },
       {
+        "code": "TR",
+        "name": "Türkiye",
+        "configs_count": 17,
+        "proxies_count": 8,
+        "avg_config_ping": 411.8,
+        "avg_proxy_ping": 68.3,
+        "total": 25
+      },
+      {
         "code": "RO",
         "name": "Romania",
         "configs_count": 18,
         "proxies_count": 7,
         "avg_config_ping": 1423.6,
-        "avg_proxy_ping": 272.2,
+        "avg_proxy_ping": 78.0,
         "total": 25
-      },
-      {
-        "code": "TR",
-        "name": "Türkiye",
-        "configs_count": 17,
-        "proxies_count": 5,
-        "avg_config_ping": 411.8,
-        "avg_proxy_ping": 278.1,
-        "total": 22
       },
       {
         "code": "IT",
@@ -237,10 +237,10 @@
         "code": "CZ",
         "name": "Czechia",
         "configs_count": 4,
-        "proxies_count": 10,
+        "proxies_count": 13,
         "avg_config_ping": 86.5,
-        "avg_proxy_ping": 169.6,
-        "total": 14
+        "avg_proxy_ping": 255.8,
+        "total": 17
       },
       {
         "code": "BG",
@@ -284,7 +284,7 @@
         "configs_count": 4,
         "proxies_count": 1,
         "avg_config_ping": 1335.1,
-        "avg_proxy_ping": 278.4,
+        "avg_proxy_ping": 253.7,
         "total": 5
       },
       {
@@ -293,7 +293,7 @@
         "configs_count": 4,
         "proxies_count": 1,
         "avg_config_ping": 985.5,
-        "avg_proxy_ping": 159.7,
+        "avg_proxy_ping": 214.4,
         "total": 5
       },
       {
@@ -347,7 +347,7 @@
         "configs_count": 1,
         "proxies_count": 1,
         "avg_config_ping": 140.3,
-        "avg_proxy_ping": 833.0,
+        "avg_proxy_ping": 83.4,
         "total": 2
       },
       {
@@ -357,6 +357,15 @@
         "proxies_count": 0,
         "avg_config_ping": 1660.5,
         "avg_proxy_ping": 0,
+        "total": 2
+      },
+      {
+        "code": "AM",
+        "name": "Armenia",
+        "configs_count": 0,
+        "proxies_count": 2,
+        "avg_config_ping": 0,
+        "avg_proxy_ping": 85.7,
         "total": 2
       },
       {
@@ -410,7 +419,7 @@
         "configs_count": 0,
         "proxies_count": 1,
         "avg_config_ping": 0,
-        "avg_proxy_ping": 16.6,
+        "avg_proxy_ping": 16.8,
         "total": 1
       },
       {
@@ -419,7 +428,7 @@
         "configs_count": 0,
         "proxies_count": 1,
         "avg_config_ping": 0,
-        "avg_proxy_ping": 30.4,
+        "avg_proxy_ping": 28.6,
         "total": 1
       },
       {
@@ -428,7 +437,7 @@
         "configs_count": 0,
         "proxies_count": 1,
         "avg_config_ping": 0,
-        "avg_proxy_ping": 303.4,
+        "avg_proxy_ping": 108.5,
         "total": 1
       }
     ]
@@ -465,13 +474,13 @@
       "name": "G LOL G",
       "handle": "@WoW_GLG",
       "active_configs": 201,
-      "active_proxies": 140,
+      "active_proxies": 139,
       "verified_configs": 34,
       "verified_subs": 661,
       "verified_files": 0,
       "verified_proxies": 256,
       "verified_total": 951,
-      "active_total": 341
+      "active_total": 340
     },
     {
       "rank": 4,
@@ -504,26 +513,26 @@
       "name": "آرع شاید",
       "handle": "@Areshayad",
       "active_configs": 2,
-      "active_proxies": 203,
+      "active_proxies": 200,
       "verified_configs": 50,
       "verified_subs": 14,
       "verified_files": 0,
       "verified_proxies": 405,
       "verified_total": 469,
-      "active_total": 205
+      "active_total": 202
     },
     {
       "rank": 7,
       "name": "𝐊𝐚𝐦𝐲𝐚𝐫",
       "handle": "@kamyar_Am2",
       "active_configs": 30,
-      "active_proxies": 171,
+      "active_proxies": 169,
       "verified_configs": 0,
       "verified_subs": 580,
       "verified_files": 0,
       "verified_proxies": 312,
       "verified_total": 892,
-      "active_total": 201
+      "active_total": 199
     },
     {
       "rank": 8,
@@ -631,6 +640,19 @@
     },
     {
       "rank": 16,
+      "name": "Heretic",
+      "handle": "@elder_god_fm",
+      "active_configs": 3,
+      "active_proxies": 49,
+      "verified_configs": 26,
+      "verified_subs": 0,
+      "verified_files": 0,
+      "verified_proxies": 101,
+      "verified_total": 127,
+      "active_total": 52
+    },
+    {
+      "rank": 17,
       "name": "ADMIN 🟢",
       "handle": "@daily_configs_admin",
       "active_configs": 47,
@@ -643,7 +665,7 @@
       "active_total": 50
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "Leviko",
       "handle": "@GodLeviko",
       "active_configs": 46,
@@ -656,7 +678,7 @@
       "active_total": 46
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "ડꪖꪑꪖꪀ",
       "handle": "@Samanwn",
       "active_configs": 0,
@@ -669,7 +691,7 @@
       "active_total": 43
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "‌🇪 🇭 🇸 🇦 🇳 ᬉ ⃤",
       "handle": "@xray_agent",
       "active_configs": 39,
@@ -682,7 +704,7 @@
       "active_total": 39
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "A❤️ MORTEZAIE",
       "handle": "@adel_mm8957",
       "active_configs": 5,
@@ -692,19 +714,6 @@
       "verified_files": 0,
       "verified_proxies": 91,
       "verified_total": 251,
-      "active_total": 38
-    },
-    {
-      "rank": 21,
-      "name": "Heretic",
-      "handle": "@elder_god_fm",
-      "active_configs": 3,
-      "active_proxies": 35,
-      "verified_configs": 26,
-      "verified_subs": 0,
-      "verified_files": 0,
-      "verified_proxies": 87,
-      "verified_total": 113,
       "active_total": 38
     },
     {
@@ -755,8 +764,8 @@
       "verified_configs": 225,
       "verified_subs": 0,
       "verified_files": 0,
-      "verified_proxies": 47,
-      "verified_total": 272,
+      "verified_proxies": 48,
+      "verified_total": 273,
       "active_total": 31
     },
     {
@@ -865,6 +874,19 @@
     },
     {
       "rank": 34,
+      "name": "Arsalan",
+      "handle": "@imarsalan1",
+      "active_configs": 11,
+      "active_proxies": 3,
+      "verified_configs": 18,
+      "verified_subs": 0,
+      "verified_files": 0,
+      "verified_proxies": 3,
+      "verified_total": 21,
+      "active_total": 14
+    },
+    {
+      "rank": 35,
       "name": "Hesam",
       "handle": "@Hesamammmmmm",
       "active_configs": 11,
@@ -877,7 +899,7 @@
       "active_total": 14
     },
     {
-      "rank": 35,
+      "rank": 36,
       "name": "𝗔𝗱𝗺𝗶𝗻",
       "handle": "@iPCHAD",
       "active_configs": 11,
@@ -888,19 +910,6 @@
       "verified_proxies": 3,
       "verified_total": 150,
       "active_total": 12
-    },
-    {
-      "rank": 36,
-      "name": "Arsalan",
-      "handle": "@imarsalan1",
-      "active_configs": 11,
-      "active_proxies": 0,
-      "verified_configs": 18,
-      "verified_subs": 0,
-      "verified_files": 0,
-      "verified_proxies": 0,
-      "verified_total": 18,
-      "active_total": 11
     },
     {
       "rank": 37,
@@ -3044,39 +3053,39 @@
         "name": "آرع شاید",
         "handle": "@Areshayad",
         "active_configs": 0,
-        "active_proxies": 203,
+        "active_proxies": 200,
         "verified_configs": 0,
         "verified_subs": 0,
         "verified_files": 0,
         "verified_proxies": 405,
         "verified_total": 405,
-        "active_total": 203
+        "active_total": 200
       },
       {
         "rank": 2,
         "name": "𝐊𝐚𝐦𝐲𝐚𝐫",
         "handle": "@kamyar_Am2",
         "active_configs": 0,
-        "active_proxies": 171,
+        "active_proxies": 169,
         "verified_configs": 0,
         "verified_subs": 0,
         "verified_files": 0,
         "verified_proxies": 312,
         "verified_total": 312,
-        "active_total": 171
+        "active_total": 169
       },
       {
         "rank": 3,
         "name": "G LOL G",
         "handle": "@WoW_GLG",
         "active_configs": 0,
-        "active_proxies": 140,
+        "active_proxies": 139,
         "verified_configs": 0,
         "verified_subs": 0,
         "verified_files": 0,
         "verified_proxies": 256,
         "verified_total": 256,
-        "active_total": 140
+        "active_total": 139
       },
       {
         "rank": 4,
@@ -3158,6 +3167,19 @@
       },
       {
         "rank": 10,
+        "name": "Heretic",
+        "handle": "@elder_god_fm",
+        "active_configs": 0,
+        "active_proxies": 49,
+        "verified_configs": 0,
+        "verified_subs": 0,
+        "verified_files": 0,
+        "verified_proxies": 101,
+        "verified_total": 101,
+        "active_total": 49
+      },
+      {
+        "rank": 11,
         "name": "ડꪖꪑꪖꪀ",
         "handle": "@Samanwn",
         "active_configs": 0,
@@ -3170,7 +3192,7 @@
         "active_total": 43
       },
       {
-        "rank": 11,
+        "rank": 12,
         "name": "🅿@ŕ$🅰",
         "handle": "@Ab5653",
         "active_configs": 0,
@@ -3183,7 +3205,7 @@
         "active_total": 41
       },
       {
-        "rank": 12,
+        "rank": 13,
         "name": "Yasin Sahebkar",
         "handle": "@yasinsahebkar",
         "active_configs": 0,
@@ -3194,19 +3216,6 @@
         "verified_proxies": 37,
         "verified_total": 37,
         "active_total": 37
-      },
-      {
-        "rank": 13,
-        "name": "Heretic",
-        "handle": "@elder_god_fm",
-        "active_configs": 0,
-        "active_proxies": 35,
-        "verified_configs": 0,
-        "verified_subs": 0,
-        "verified_files": 0,
-        "verified_proxies": 87,
-        "verified_total": 87,
-        "active_total": 35
       },
       {
         "rank": 14,
@@ -3321,8 +3330,8 @@
         "verified_configs": 0,
         "verified_subs": 0,
         "verified_files": 0,
-        "verified_proxies": 47,
-        "verified_total": 47,
+        "verified_proxies": 48,
+        "verified_total": 48,
         "active_total": 16
       },
       {
@@ -3574,6 +3583,19 @@
       },
       {
         "rank": 42,
+        "name": "Arsalan",
+        "handle": "@imarsalan1",
+        "active_configs": 0,
+        "active_proxies": 3,
+        "verified_configs": 0,
+        "verified_subs": 0,
+        "verified_files": 0,
+        "verified_proxies": 3,
+        "verified_total": 3,
+        "active_total": 3
+      },
+      {
+        "rank": 43,
         "name": "ADMIN 🟢",
         "handle": "@daily_configs_admin",
         "active_configs": 0,
@@ -3586,7 +3608,7 @@
         "active_total": 3
       },
       {
-        "rank": 43,
+        "rank": 44,
         "name": "Mr_ M",
         "handle": "@MahanSGE",
         "active_configs": 0,
@@ -3599,7 +3621,7 @@
         "active_total": 3
       },
       {
-        "rank": 44,
+        "rank": 45,
         "name": "VANDDAD",
         "handle": "@MAXlMOM",
         "active_configs": 0,
@@ -3612,7 +3634,7 @@
         "active_total": 3
       },
       {
-        "rank": 45,
+        "rank": 46,
         "name": "...",
         "handle": "@Intlnet",
         "active_configs": 0,
@@ -3625,7 +3647,7 @@
         "active_total": 2
       },
       {
-        "rank": 46,
+        "rank": 47,
         "name": "🆁🅰🅼🅸🅽",
         "handle": "",
         "active_configs": 0,
@@ -3638,7 +3660,7 @@
         "active_total": 2
       },
       {
-        "rank": 47,
+        "rank": 48,
         "name": "Mohammad",
         "handle": "@mohi_jfre",
         "active_configs": 0,
@@ -3651,7 +3673,7 @@
         "active_total": 2
       },
       {
-        "rank": 48,
+        "rank": 49,
         "name": "Vs Tavana",
         "handle": "@Vstavana",
         "active_configs": 0,
@@ -3664,7 +3686,7 @@
         "active_total": 2
       },
       {
-        "rank": 49,
+        "rank": 50,
         "name": "𓆩حاجیکا𓆪",
         "handle": "@me_hajika",
         "active_configs": 0,
@@ -3677,7 +3699,7 @@
         "active_total": 2
       },
       {
-        "rank": 50,
+        "rank": 51,
         "name": "SIM CHI",
         "handle": "@parsimq",
         "active_configs": 0,
@@ -3690,7 +3712,7 @@
         "active_total": 2
       },
       {
-        "rank": 51,
+        "rank": 52,
         "name": "Meti",
         "handle": "@Met6i",
         "active_configs": 0,
@@ -3703,7 +3725,7 @@
         "active_total": 2
       },
       {
-        "rank": 52,
+        "rank": 53,
         "name": "Taha",
         "handle": "@TAHA148pro",
         "active_configs": 0,
@@ -3716,7 +3738,7 @@
         "active_total": 1
       },
       {
-        "rank": 53,
+        "rank": 54,
         "name": "𝗔𝗱𝗺𝗶𝗻",
         "handle": "@iPCHAD",
         "active_configs": 0,
@@ -3729,7 +3751,7 @@
         "active_total": 1
       },
       {
-        "rank": 54,
+        "rank": 55,
         "name": "Reza Mohammad",
         "handle": "@Rezg1o",
         "active_configs": 0,
@@ -3742,7 +3764,7 @@
         "active_total": 1
       },
       {
-        "rank": 55,
+        "rank": 56,
         "name": "𝑴𝒐𝒉𝒂𝒎𝒂𝒅𝑹𝒆𝒛𝒂",
         "handle": "@TheMI6HEX",
         "active_configs": 0,
@@ -3755,7 +3777,7 @@
         "active_total": 1
       },
       {
-        "rank": 56,
+        "rank": 57,
         "name": "...♡",
         "handle": "",
         "active_configs": 0,
@@ -3768,7 +3790,7 @@
         "active_total": 1
       },
       {
-        "rank": 57,
+        "rank": 58,
         "name": "👑Masoud👑",
         "handle": "@Masoudddd7",
         "active_configs": 0,
@@ -3781,7 +3803,7 @@
         "active_total": 1
       },
       {
-        "rank": 58,
+        "rank": 59,
         "name": "| محمدزاده |",
         "handle": "@MohammadzadehAds",
         "active_configs": 0,
@@ -3794,7 +3816,7 @@
         "active_total": 1
       },
       {
-        "rank": 59,
+        "rank": 60,
         "name": "💤",
         "handle": "",
         "active_configs": 0,
@@ -3807,7 +3829,7 @@
         "active_total": 1
       },
       {
-        "rank": 60,
+        "rank": 61,
         "name": "Cutizeh",
         "handle": "",
         "active_configs": 0,
@@ -3820,7 +3842,7 @@
         "active_total": 1
       },
       {
-        "rank": 61,
+        "rank": 62,
         "name": "𝓜𝓪𝓼𝓸𝓾𝓭",
         "handle": "@imasoud76",
         "active_configs": 0,
@@ -3833,7 +3855,7 @@
         "active_total": 1
       },
       {
-        "rank": 62,
+        "rank": 63,
         "name": "ᵏᶦⁿᵍ™𝓡𝓸𝓴𝓸𝓲 𝟏𝟒:𝟑𝟗",
         "handle": "@king_rokoi",
         "active_configs": 0,
@@ -3846,7 +3868,7 @@
         "active_total": 1
       },
       {
-        "rank": 63,
+        "rank": 64,
         "name": "a m",
         "handle": "@A_MM0903",
         "active_configs": 0,
@@ -3859,7 +3881,7 @@
         "active_total": 1
       },
       {
-        "rank": 64,
+        "rank": 65,
         "name": "دنیابین",
         "handle": "@donyabin96",
         "active_configs": 0,
@@ -3872,7 +3894,7 @@
         "active_total": 1
       },
       {
-        "rank": 65,
+        "rank": 66,
         "name": "پشتیبان دوم بلک‌نت",
         "handle": "@blacknet2_support",
         "active_configs": 0,
@@ -3885,7 +3907,7 @@
         "active_total": 1
       },
       {
-        "rank": 66,
+        "rank": 67,
         "name": "𝓝𝓸𝓸𝓻𝓪",
         "handle": "@Noooraa2003",
         "active_configs": 0,
@@ -3898,7 +3920,7 @@
         "active_total": 1
       },
       {
-        "rank": 67,
+        "rank": 68,
         "name": "آزاد",
         "handle": "@Azad1777",
         "active_configs": 0,
@@ -3911,7 +3933,7 @@
         "active_total": 0
       },
       {
-        "rank": 68,
+        "rank": 69,
         "name": "nrges",
         "handle": "",
         "active_configs": 0,
@@ -3924,7 +3946,7 @@
         "active_total": 0
       },
       {
-        "rank": 69,
+        "rank": 70,
         "name": "bahad",
         "handle": "@imbahad",
         "active_configs": 0,
@@ -3937,7 +3959,7 @@
         "active_total": 0
       },
       {
-        "rank": 70,
+        "rank": 71,
         "name": "Support Netrino",
         "handle": "@ne_support1",
         "active_configs": 0,
@@ -3950,7 +3972,7 @@
         "active_total": 0
       },
       {
-        "rank": 71,
+        "rank": 72,
         "name": "mr tanha",
         "handle": "@mrtanhi",
         "active_configs": 0,
@@ -3963,7 +3985,7 @@
         "active_total": 0
       },
       {
-        "rank": 72,
+        "rank": 73,
         "name": "𝑆𝑜𝑟𝑜𝑢𝑠ℎ",
         "handle": "@Pesarghamha1997",
         "active_configs": 0,
@@ -3976,7 +3998,7 @@
         "active_total": 0
       },
       {
-        "rank": 73,
+        "rank": 74,
         "name": "Emi",
         "handle": "@emioog07",
         "active_configs": 0,
@@ -3989,7 +4011,7 @@
         "active_total": 0
       },
       {
-        "rank": 74,
+        "rank": 75,
         "name": "𝑇𝑅𝑂𝑌 ‎𝟭𝟲:𝟭𝟰‎",
         "handle": "@ORGTROY",
         "active_configs": 0,
@@ -4002,7 +4024,7 @@
         "active_total": 0
       },
       {
-        "rank": 75,
+        "rank": 76,
         "name": "مجید",
         "handle": "",
         "active_configs": 0,
@@ -4015,7 +4037,7 @@
         "active_total": 0
       },
       {
-        "rank": 76,
+        "rank": 77,
         "name": "yooo",
         "handle": "@v_o_i_d_x_01",
         "active_configs": 0,
@@ -4028,7 +4050,7 @@
         "active_total": 0
       },
       {
-        "rank": 77,
+        "rank": 78,
         "name": "Ali Sadri",
         "handle": "@AliSadri5890",
         "active_configs": 0,
@@ -4041,7 +4063,7 @@
         "active_total": 0
       },
       {
-        "rank": 78,
+        "rank": 79,
         "name": "امیرحسین رودکی",
         "handle": "@am_rudaki",
         "active_configs": 0,
@@ -4054,7 +4076,7 @@
         "active_total": 0
       },
       {
-        "rank": 79,
+        "rank": 80,
         "name": "𝚙𝚜𝚢𝚌𝚑𝚘",
         "handle": "@p_s_ycho",
         "active_configs": 0,
@@ -4067,7 +4089,7 @@
         "active_total": 0
       },
       {
-        "rank": 80,
+        "rank": 81,
         "name": "​🇦​​🇲​​🇮​​🇳​",
         "handle": "@Freeman1990s",
         "active_configs": 0,
@@ -4080,7 +4102,7 @@
         "active_total": 0
       },
       {
-        "rank": 81,
+        "rank": 82,
         "name": "A M I N A M (؛ 𝄞",
         "handle": "@mmdaqaorg",
         "active_configs": 0,
@@ -4093,7 +4115,7 @@
         "active_total": 0
       },
       {
-        "rank": 82,
+        "rank": 83,
         "name": "ᴛᴀʜᴀ",
         "handle": "@ststn7",
         "active_configs": 0,
@@ -4106,7 +4128,7 @@
         "active_total": 0
       },
       {
-        "rank": 83,
+        "rank": 84,
         "name": "𝓜𝓻. 𝓡𝓸𝓫𝓸𝓽",
         "handle": "@mr_robot_lin",
         "active_configs": 0,
@@ -4119,7 +4141,7 @@
         "active_total": 0
       },
       {
-        "rank": 84,
+        "rank": 85,
         "name": "Po",
         "handle": "@UnityReal",
         "active_configs": 0,
@@ -4132,7 +4154,7 @@
         "active_total": 0
       },
       {
-        "rank": 85,
+        "rank": 86,
         "name": "𝓲𝓛𝓲𝓨𝓪 ~𝟣𝟪",
         "handle": "@iamsxlxm",
         "active_configs": 0,
@@ -4145,7 +4167,7 @@
         "active_total": 0
       },
       {
-        "rank": 86,
+        "rank": 87,
         "name": "Shayrad",
         "handle": "@ShayradIR",
         "active_configs": 0,
@@ -4158,7 +4180,7 @@
         "active_total": 0
       },
       {
-        "rank": 87,
+        "rank": 88,
         "name": "امیرپارسا گودمن",
         "handle": "@xsparvin",
         "active_configs": 0,
@@ -4171,7 +4193,7 @@
         "active_total": 0
       },
       {
-        "rank": 88,
+        "rank": 89,
         "name": "zare",
         "handle": "",
         "active_configs": 0,
@@ -4184,7 +4206,7 @@
         "active_total": 0
       },
       {
-        "rank": 89,
+        "rank": 90,
         "name": "ZIRO",
         "handle": "@ili_mizo",
         "active_configs": 0,
@@ -4197,7 +4219,7 @@
         "active_total": 0
       },
       {
-        "rank": 90,
+        "rank": 91,
         "name": "꧁𝒍𝒆𝒐𝒏꧂ 18:19",
         "handle": "@leonSKENEDI10",
         "active_configs": 0,
@@ -4242,13 +4264,13 @@
         "name": "G LOL G",
         "handle": "@WoW_GLG",
         "active_configs": 201,
-        "active_proxies": 140,
+        "active_proxies": 139,
         "verified_configs": 34,
         "verified_subs": 661,
         "verified_files": 0,
         "verified_proxies": 256,
         "verified_total": 951,
-        "active_total": 341
+        "active_total": 340
       },
       {
         "rank": 4,
@@ -4281,26 +4303,26 @@
         "name": "آرع شاید",
         "handle": "@Areshayad",
         "active_configs": 2,
-        "active_proxies": 203,
+        "active_proxies": 200,
         "verified_configs": 50,
         "verified_subs": 14,
         "verified_files": 0,
         "verified_proxies": 405,
         "verified_total": 469,
-        "active_total": 205
+        "active_total": 202
       },
       {
         "rank": 7,
         "name": "𝐊𝐚𝐦𝐲𝐚𝐫",
         "handle": "@kamyar_Am2",
         "active_configs": 30,
-        "active_proxies": 171,
+        "active_proxies": 169,
         "verified_configs": 0,
         "verified_subs": 580,
         "verified_files": 0,
         "verified_proxies": 312,
         "verified_total": 892,
-        "active_total": 201
+        "active_total": 199
       },
       {
         "rank": 8,
@@ -4408,6 +4430,19 @@
       },
       {
         "rank": 16,
+        "name": "Heretic",
+        "handle": "@elder_god_fm",
+        "active_configs": 3,
+        "active_proxies": 49,
+        "verified_configs": 26,
+        "verified_subs": 0,
+        "verified_files": 0,
+        "verified_proxies": 101,
+        "verified_total": 127,
+        "active_total": 52
+      },
+      {
+        "rank": 17,
         "name": "ADMIN 🟢",
         "handle": "@daily_configs_admin",
         "active_configs": 47,
@@ -4420,7 +4455,7 @@
         "active_total": 50
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "Leviko",
         "handle": "@GodLeviko",
         "active_configs": 46,
@@ -4433,7 +4468,7 @@
         "active_total": 46
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "ડꪖꪑꪖꪀ",
         "handle": "@Samanwn",
         "active_configs": 0,
@@ -4446,7 +4481,7 @@
         "active_total": 43
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "‌🇪 🇭 🇸 🇦 🇳 ᬉ ⃤",
         "handle": "@xray_agent",
         "active_configs": 39,
@@ -4459,7 +4494,7 @@
         "active_total": 39
       },
       {
-        "rank": 20,
+        "rank": 21,
         "name": "A❤️ MORTEZAIE",
         "handle": "@adel_mm8957",
         "active_configs": 5,
@@ -4469,19 +4504,6 @@
         "verified_files": 0,
         "verified_proxies": 91,
         "verified_total": 251,
-        "active_total": 38
-      },
-      {
-        "rank": 21,
-        "name": "Heretic",
-        "handle": "@elder_god_fm",
-        "active_configs": 3,
-        "active_proxies": 35,
-        "verified_configs": 26,
-        "verified_subs": 0,
-        "verified_files": 0,
-        "verified_proxies": 87,
-        "verified_total": 113,
         "active_total": 38
       },
       {
@@ -4532,8 +4554,8 @@
         "verified_configs": 225,
         "verified_subs": 0,
         "verified_files": 0,
-        "verified_proxies": 47,
-        "verified_total": 272,
+        "verified_proxies": 48,
+        "verified_total": 273,
         "active_total": 31
       },
       {
@@ -4642,6 +4664,19 @@
       },
       {
         "rank": 34,
+        "name": "Arsalan",
+        "handle": "@imarsalan1",
+        "active_configs": 11,
+        "active_proxies": 3,
+        "verified_configs": 18,
+        "verified_subs": 0,
+        "verified_files": 0,
+        "verified_proxies": 3,
+        "verified_total": 21,
+        "active_total": 14
+      },
+      {
+        "rank": 35,
         "name": "Hesam",
         "handle": "@Hesamammmmmm",
         "active_configs": 11,
@@ -4654,7 +4689,7 @@
         "active_total": 14
       },
       {
-        "rank": 35,
+        "rank": 36,
         "name": "𝗔𝗱𝗺𝗶𝗻",
         "handle": "@iPCHAD",
         "active_configs": 11,
@@ -4665,19 +4700,6 @@
         "verified_proxies": 3,
         "verified_total": 150,
         "active_total": 12
-      },
-      {
-        "rank": 36,
-        "name": "Arsalan",
-        "handle": "@imarsalan1",
-        "active_configs": 11,
-        "active_proxies": 0,
-        "verified_configs": 18,
-        "verified_subs": 0,
-        "verified_files": 0,
-        "verified_proxies": 0,
-        "verified_total": 18,
-        "active_total": 11
       },
       {
         "rank": 37,
