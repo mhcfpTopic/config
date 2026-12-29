@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T02:18:16+03:30",
+  "updated_at": "2026-12-29T04:16:27+03:30",
   "summary": {
     "active_configs": 1791,
-    "active_proxies": 2088,
+    "active_proxies": 2097,
     "countries_count": 61,
     "total_donors": 100,
     "config_donors": 100,
@@ -13,7 +13,7 @@
       "xray:ss": 631,
       "xray:hy2": 1,
       "xray:trojan": 3,
-      "telegram-proxy:proxy": 1927,
+      "telegram-proxy:proxy": 1936,
       "telegram-proxy:webproxy": 161
     },
     "countries": [
@@ -21,37 +21,37 @@
         "code": "IR",
         "name": "Iran",
         "configs_count": 13,
-        "proxies_count": 944,
+        "proxies_count": 950,
         "avg_config_ping": 778.6,
-        "avg_proxy_ping": 21.4,
-        "total": 957
+        "avg_proxy_ping": 42.0,
+        "total": 963
       },
       {
         "code": "US",
         "name": "United States",
         "configs_count": 682,
-        "proxies_count": 161,
+        "proxies_count": 156,
         "avg_config_ping": 543.8,
-        "avg_proxy_ping": 1111.7,
-        "total": 843
+        "avg_proxy_ping": 1134.3,
+        "total": 838
       },
       {
         "code": "DE",
         "name": "Germany",
         "configs_count": 236,
-        "proxies_count": 533,
+        "proxies_count": 543,
         "avg_config_ping": 245.8,
-        "avg_proxy_ping": 40.2,
-        "total": 769
+        "avg_proxy_ping": 106.5,
+        "total": 779
       },
       {
         "code": "NL",
         "name": "The Netherlands",
         "configs_count": 143,
-        "proxies_count": 72,
+        "proxies_count": 71,
         "avg_config_ping": 174.8,
-        "avg_proxy_ping": 25.8,
-        "total": 215
+        "avg_proxy_ping": 48.8,
+        "total": 214
       },
       {
         "code": "XX",
@@ -59,7 +59,7 @@
         "configs_count": 1,
         "proxies_count": 152,
         "avg_config_ping": 6854.0,
-        "avg_proxy_ping": 15.9,
+        "avg_proxy_ping": 42.6,
         "total": 153
       },
       {
@@ -68,17 +68,17 @@
         "configs_count": 122,
         "proxies_count": 5,
         "avg_config_ping": 288.0,
-        "avg_proxy_ping": 47.1,
+        "avg_proxy_ping": 103.9,
         "total": 127
       },
       {
         "code": "FI",
         "name": "Finland",
         "configs_count": 20,
-        "proxies_count": 101,
+        "proxies_count": 94,
         "avg_config_ping": 503.4,
-        "avg_proxy_ping": 41.7,
-        "total": 121
+        "avg_proxy_ping": 104.2,
+        "total": 114
       },
       {
         "code": "FR",
@@ -86,7 +86,7 @@
         "configs_count": 103,
         "proxies_count": 6,
         "avg_config_ping": 123.3,
-        "avg_proxy_ping": 31.4,
+        "avg_proxy_ping": 112.1,
         "total": 109
       },
       {
@@ -104,7 +104,7 @@
         "configs_count": 11,
         "proxies_count": 53,
         "avg_config_ping": 305.2,
-        "avg_proxy_ping": 1406.9,
+        "avg_proxy_ping": 1282.6,
         "total": 64
       },
       {
@@ -122,7 +122,7 @@
         "configs_count": 34,
         "proxies_count": 3,
         "avg_config_ping": 180.9,
-        "avg_proxy_ping": 54.5,
+        "avg_proxy_ping": 142.8,
         "total": 37
       },
       {
@@ -135,22 +135,22 @@
         "total": 36
       },
       {
-        "code": "IT",
-        "name": "Italy",
-        "configs_count": 31,
-        "proxies_count": 2,
-        "avg_config_ping": 126.5,
-        "avg_proxy_ping": 38.8,
-        "total": 33
-      },
-      {
         "code": "SG",
         "name": "Singapore",
         "configs_count": 26,
-        "proxies_count": 4,
+        "proxies_count": 7,
         "avg_config_ping": 909.5,
-        "avg_proxy_ping": 254.4,
-        "total": 30
+        "avg_proxy_ping": 331.9,
+        "total": 33
+      },
+      {
+        "code": "IT",
+        "name": "Italy",
+        "configs_count": 31,
+        "proxies_count": 0,
+        "avg_config_ping": 126.5,
+        "avg_proxy_ping": 0,
+        "total": 31
       },
       {
         "code": "PL",
@@ -158,7 +158,16 @@
         "configs_count": 19,
         "proxies_count": 7,
         "avg_config_ping": 583.9,
-        "avg_proxy_ping": 45.2,
+        "avg_proxy_ping": 142.6,
+        "total": 26
+      },
+      {
+        "code": "JP",
+        "name": "Japan",
+        "configs_count": 15,
+        "proxies_count": 11,
+        "avg_config_ping": 1579.2,
+        "avg_proxy_ping": 111.4,
         "total": 26
       },
       {
@@ -171,31 +180,13 @@
         "total": 21
       },
       {
-        "code": "TR",
-        "name": "Türkiye",
-        "configs_count": 7,
-        "proxies_count": 13,
-        "avg_config_ping": 989.4,
-        "avg_proxy_ping": 41.8,
-        "total": 20
-      },
-      {
-        "code": "JP",
-        "name": "Japan",
-        "configs_count": 15,
-        "proxies_count": 5,
-        "avg_config_ping": 1579.2,
-        "avg_proxy_ping": 25.7,
-        "total": 20
-      },
-      {
         "code": "IE",
         "name": "Ireland",
         "configs_count": 16,
-        "proxies_count": 3,
+        "proxies_count": 2,
         "avg_config_ping": 195.6,
-        "avg_proxy_ping": 28.4,
-        "total": 19
+        "avg_proxy_ping": 59.0,
+        "total": 18
       },
       {
         "code": "AT",
@@ -204,6 +195,15 @@
         "proxies_count": 0,
         "avg_config_ping": 177.9,
         "avg_proxy_ping": 0,
+        "total": 17
+      },
+      {
+        "code": "TR",
+        "name": "Türkiye",
+        "configs_count": 7,
+        "proxies_count": 10,
+        "avg_config_ping": 989.4,
+        "avg_proxy_ping": 88.2,
         "total": 17
       },
       {
@@ -221,17 +221,17 @@
         "configs_count": 3,
         "proxies_count": 8,
         "avg_config_ping": 419.8,
-        "avg_proxy_ping": 57.2,
+        "avg_proxy_ping": 158.9,
         "total": 11
       },
       {
         "code": "RU",
         "name": "Russia",
         "configs_count": 1,
-        "proxies_count": 7,
+        "proxies_count": 9,
         "avg_config_ping": 242.6,
-        "avg_proxy_ping": 62.3,
-        "total": 8
+        "avg_proxy_ping": 176.5,
+        "total": 10
       },
       {
         "code": "BR",
@@ -276,15 +276,6 @@
         "proxies_count": 0,
         "avg_config_ping": 434.0,
         "avg_proxy_ping": 0,
-        "total": 5
-      },
-      {
-        "code": "SC",
-        "name": "Seychelles",
-        "configs_count": 4,
-        "proxies_count": 1,
-        "avg_config_ping": 270.9,
-        "avg_proxy_ping": 37.9,
         "total": 5
       },
       {
@@ -342,6 +333,15 @@
         "total": 5
       },
       {
+        "code": "SC",
+        "name": "Seychelles",
+        "configs_count": 4,
+        "proxies_count": 0,
+        "avg_config_ping": 270.9,
+        "avg_proxy_ping": 0,
+        "total": 4
+      },
+      {
         "code": "SK",
         "name": "Slovakia",
         "configs_count": 4,
@@ -360,12 +360,21 @@
         "total": 4
       },
       {
+        "code": "CY",
+        "name": "Cyprus",
+        "configs_count": 1,
+        "proxies_count": 3,
+        "avg_config_ping": 208.0,
+        "avg_proxy_ping": 115.7,
+        "total": 4
+      },
+      {
         "code": "LV",
         "name": "Latvia",
         "configs_count": 3,
         "proxies_count": 1,
         "avg_config_ping": 472.2,
-        "avg_proxy_ping": 125.6,
+        "avg_proxy_ping": 275.6,
         "total": 4
       },
       {
@@ -438,15 +447,6 @@
         "proxies_count": 0,
         "avg_config_ping": 161.1,
         "avg_proxy_ping": 0,
-        "total": 2
-      },
-      {
-        "code": "CY",
-        "name": "Cyprus",
-        "configs_count": 1,
-        "proxies_count": 1,
-        "avg_config_ping": 208.0,
-        "avg_proxy_ping": 24.2,
         "total": 2
       },
       {
@@ -572,7 +572,7 @@
         "configs_count": 0,
         "proxies_count": 1,
         "avg_config_ping": 0,
-        "avg_proxy_ping": 30.5,
+        "avg_proxy_ping": 30.7,
         "total": 1
       }
     ]
@@ -622,13 +622,13 @@
       "name": "𝐊𝐚𝐦𝐲𝐚𝐫",
       "handle": "@kamyar_Am2",
       "active_configs": 13,
-      "active_proxies": 171,
+      "active_proxies": 176,
       "verified_configs": 0,
       "verified_subs": 651,
       "verified_files": 0,
-      "verified_proxies": 379,
-      "verified_total": 1030,
-      "active_total": 184
+      "verified_proxies": 384,
+      "verified_total": 1035,
+      "active_total": 189
     },
     {
       "rank": 5,
@@ -713,13 +713,13 @@
       "name": "Arsalan",
       "handle": "@imnotarsalan",
       "active_configs": 8,
-      "active_proxies": 53,
+      "active_proxies": 54,
       "verified_configs": 269,
       "verified_subs": 0,
       "verified_files": 0,
-      "verified_proxies": 110,
-      "verified_total": 379,
-      "active_total": 61
+      "verified_proxies": 111,
+      "verified_total": 380,
+      "active_total": 62
     },
     {
       "rank": 12,
@@ -817,13 +817,13 @@
       "name": "Support | پشتیبانی",
       "handle": "@BaleNet_Support",
       "active_configs": 1,
-      "active_proxies": 35,
+      "active_proxies": 38,
       "verified_configs": 319,
       "verified_subs": 0,
       "verified_files": 0,
-      "verified_proxies": 86,
-      "verified_total": 405,
-      "active_total": 36
+      "verified_proxies": 89,
+      "verified_total": 408,
+      "active_total": 39
     },
     {
       "rank": 20,
@@ -3201,13 +3201,13 @@
         "name": "𝐊𝐚𝐦𝐲𝐚𝐫",
         "handle": "@kamyar_Am2",
         "active_configs": 0,
-        "active_proxies": 171,
+        "active_proxies": 176,
         "verified_configs": 0,
         "verified_subs": 0,
         "verified_files": 0,
-        "verified_proxies": 379,
-        "verified_total": 379,
-        "active_total": 171
+        "verified_proxies": 384,
+        "verified_total": 384,
+        "active_total": 176
       },
       {
         "rank": 3,
@@ -3318,13 +3318,13 @@
         "name": "Arsalan",
         "handle": "@imnotarsalan",
         "active_configs": 0,
-        "active_proxies": 53,
+        "active_proxies": 54,
         "verified_configs": 0,
         "verified_subs": 0,
         "verified_files": 0,
-        "verified_proxies": 110,
-        "verified_total": 110,
-        "active_total": 53
+        "verified_proxies": 111,
+        "verified_total": 111,
+        "active_total": 54
       },
       {
         "rank": 12,
@@ -3354,6 +3354,19 @@
       },
       {
         "rank": 14,
+        "name": "Support | پشتیبانی",
+        "handle": "@BaleNet_Support",
+        "active_configs": 0,
+        "active_proxies": 38,
+        "verified_configs": 0,
+        "verified_subs": 0,
+        "verified_files": 0,
+        "verified_proxies": 89,
+        "verified_total": 89,
+        "active_total": 38
+      },
+      {
+        "rank": 15,
         "name": "Arsalan",
         "handle": "@imarsalan1",
         "active_configs": 0,
@@ -3364,19 +3377,6 @@
         "verified_proxies": 65,
         "verified_total": 65,
         "active_total": 38
-      },
-      {
-        "rank": 15,
-        "name": "Support | پشتیبانی",
-        "handle": "@BaleNet_Support",
-        "active_configs": 0,
-        "active_proxies": 35,
-        "verified_configs": 0,
-        "verified_subs": 0,
-        "verified_files": 0,
-        "verified_proxies": 86,
-        "verified_total": 86,
-        "active_total": 35
       },
       {
         "rank": 16,
@@ -4529,13 +4529,13 @@
         "name": "𝐊𝐚𝐦𝐲𝐚𝐫",
         "handle": "@kamyar_Am2",
         "active_configs": 13,
-        "active_proxies": 171,
+        "active_proxies": 176,
         "verified_configs": 0,
         "verified_subs": 651,
         "verified_files": 0,
-        "verified_proxies": 379,
-        "verified_total": 1030,
-        "active_total": 184
+        "verified_proxies": 384,
+        "verified_total": 1035,
+        "active_total": 189
       },
       {
         "rank": 5,
@@ -4620,13 +4620,13 @@
         "name": "Arsalan",
         "handle": "@imnotarsalan",
         "active_configs": 8,
-        "active_proxies": 53,
+        "active_proxies": 54,
         "verified_configs": 269,
         "verified_subs": 0,
         "verified_files": 0,
-        "verified_proxies": 110,
-        "verified_total": 379,
-        "active_total": 61
+        "verified_proxies": 111,
+        "verified_total": 380,
+        "active_total": 62
       },
       {
         "rank": 12,
@@ -4724,13 +4724,13 @@
         "name": "Support | پشتیبانی",
         "handle": "@BaleNet_Support",
         "active_configs": 1,
-        "active_proxies": 35,
+        "active_proxies": 38,
         "verified_configs": 319,
         "verified_subs": 0,
         "verified_files": 0,
-        "verified_proxies": 86,
-        "verified_total": 405,
-        "active_total": 36
+        "verified_proxies": 89,
+        "verified_total": 408,
+        "active_total": 39
       },
       {
         "rank": 20,
